@@ -1,0 +1,24 @@
+# Core
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langgraph
+pydantic
+python-dotenv
+
+# LLM (Groq)
+langchain-groq
+
+# Embeddings + vector store
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+
+# Document loading
+pypdf
+beautifulsoup4
+requests
+
+# UI
+streamlit
