@@ -81,7 +81,26 @@ src/graph_builder/       LangGraph workflow
 src/state/               workflow state
 streamlit_app.py         chat UI
 main.py                  command-line entry point
+eval/                    retrieval test set and runner
 ```
+
+## Evaluation
+
+A small retrieval test set lives in `eval/`: 35 hand-labelled questions (24 everyday situations, 11 direct legal questions), each with the Act and section(s) that should be found. A question is a hit when any of the 5 chunks sent to the answer model comes from a labelled section.
+
+| | Top 5 | Top 10 |
+|---|---|---|
+| FAISS only (embeddings) | 80% (28/35) | 86% (30/35) |
+| Full pipeline (rewrite + rerank to 5) | **86% (30/35)** | n/a |
+
+The reranker's gain comes from pulling relevant chunks from ranks 6-10 into the top 5. Of the 5 misses, 2 are real (fake goods / cheating, abortion) and 3 are near misses where the pipeline found neighbouring sections of the same topic (partition share, adoption, bail).
+
+```bash
+python eval/run_eval.py            # uses cached query rewrites
+python eval/run_eval.py --fresh    # re-run the LLM rewrite too
+```
+
+Caveats: 35 questions is small (one question moves the score about 3 points), the labels were written by the author and are not reviewed by a lawyer, and only retrieval is measured, not answer quality.
 
 ## Limitations
 

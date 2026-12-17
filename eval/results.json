@@ -1,0 +1,836 @@
+[
+ {
+  "id": 1,
+  "kind": "story",
+  "q": "Someone hit another person with a bike and broke their leg. What offence is this?",
+  "gold": [
+   [
+    "Penal",
+    "192"
+   ],
+   [
+    "Penal",
+    "195"
+   ]
+  ],
+  "rewrite": "bike hit person broken leg grievous hurt offence",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.192",
+   "National Penal s.192",
+   "National Penal s.192",
+   "National Penal s.191",
+   "National Penal s.195"
+  ]
+ },
+ {
+  "id": 2,
+  "kind": "story",
+  "q": "My neighbour stole my goat. What can happen to him?",
+  "gold": [
+   [
+    "Penal",
+    "242"
+   ],
+   [
+    "Penal",
+    "241"
+   ]
+  ],
+  "rewrite": "neighbour larceny goat offence punishment compensation",
+  "faiss5": false,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.286",
+   "National Penal s.242",
+   "Criminal Offen s.42",
+   "National Penal s.186",
+   "National Civil s.676"
+  ]
+ },
+ {
+  "id": 3,
+  "kind": "story",
+  "q": "A man forced a woman to have sex with him. What is the punishment?",
+  "gold": [
+   [
+    "Penal",
+    "219"
+   ]
+  ],
+  "rewrite": "man forced woman to have sex offence punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.219",
+   "National Penal s.219",
+   "National Penal s.219",
+   "National Penal s.221",
+   "National Penal s.222"
+  ]
+ },
+ {
+  "id": 4,
+  "kind": "story",
+  "q": "A shopkeeper took my money and gave me fake goods knowing they were fake.",
+  "gold": [
+   [
+    "Penal",
+    "249"
+   ]
+  ],
+  "rewrite": "shopkeeper fraud fake goods offence compensation punishment",
+  "faiss5": false,
+  "faiss10": false,
+  "rerank5": false,
+  "retrieved": [
+   "National Penal s.279",
+   "National Civil s.667",
+   "National Penal s.282",
+   "National Penal s.136",
+   "National Penal s.280"
+  ]
+ },
+ {
+  "id": 5,
+  "kind": "story",
+  "q": "Someone threw acid on a girl's face.",
+  "gold": [
+   [
+    "Penal",
+    "193"
+   ]
+  ],
+  "rewrite": "acid thrown on girl's face grievous hurt offence punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.193",
+   "National Penal s.192",
+   "National Penal s.192",
+   "National Penal s.192",
+   "National Penal s.194"
+  ]
+ },
+ {
+  "id": 6,
+  "kind": "story",
+  "q": "A man killed a person on purpose. What is the law?",
+  "gold": [
+   [
+    "Penal",
+    "177"
+   ],
+   [
+    "Penal",
+    "180"
+   ]
+  ],
+  "rewrite": "intentional murder offence punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.177",
+   "National Penal s.178",
+   "National Penal s.180",
+   "National Penal s.183",
+   "National Penal s.179"
+  ]
+ },
+ {
+  "id": 7,
+  "kind": "story",
+  "q": "Two men kidnapped a businessman and demanded money.",
+  "gold": [
+   [
+    "Penal",
+    "211"
+   ],
+   [
+    "Penal",
+    "213"
+   ]
+  ],
+  "rewrite": "abduction of businessman by two men demanding ransom offence punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.211",
+   "National Penal s.212",
+   "National Penal s.213",
+   "National Penal s.214",
+   "National Penal s.244"
+  ]
+ },
+ {
+  "id": 8,
+  "kind": "story",
+  "q": "A stranger entered my house at night without permission.",
+  "gold": [
+   [
+    "Penal",
+    "284"
+   ]
+  ],
+  "rewrite": "unlawful entry at night without permission offence punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.302",
+   "National Penal s.284",
+   "National Crimi s.18",
+   "National Penal s.251",
+   "National Penal s.245"
+  ]
+ },
+ {
+  "id": 9,
+  "kind": "story",
+  "q": "Someone posted false things online to ruin my reputation.",
+  "gold": [
+   [
+    "Penal",
+    "307"
+   ]
+  ],
+  "rewrite": "hurting reputation by false statements online offence punishment compensation",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.307",
+   "National Penal s.306",
+   "National Penal s.306",
+   "National Penal s.305",
+   "National Penal s.84"
+  ]
+ },
+ {
+  "id": 10,
+  "kind": "story",
+  "q": "A friend secretly read my private emails and messages.",
+  "gold": [
+   [
+    "Penal",
+    "298"
+   ]
+  ],
+  "rewrite": "punishment for offence of privacy violation by friend reading private emails and messages",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.298",
+   "National Penal s.297",
+   "National Penal s.294",
+   "National Penal s.293",
+   "National Civil s.21"
+  ]
+ },
+ {
+  "id": 11,
+  "kind": "story",
+  "q": "A girl of 16 is being married off by her parents.",
+  "gold": [
+   [
+    "Penal",
+    "173"
+   ]
+  ],
+  "rewrite": "16‑year‑old girl forced marriage parents offence punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.173",
+   "National Penal s.171",
+   "National Civil s.133",
+   "Act Relating t s.36",
+   "Act Relating t s.36"
+  ]
+ },
+ {
+  "id": 12,
+  "kind": "story",
+  "q": "A shopkeeper refused to let a Dalit enter his shop and temple.",
+  "gold": [
+   [
+    "Penal",
+    "166"
+   ],
+   [
+    "Constitution",
+    "24"
+   ]
+  ],
+  "rewrite": "shopkeeper refusal to allow Dalit entry shop temple discrimination offence punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.166",
+   "National Penal s.160",
+   "Constitution o s.24",
+   "Constitution o s.24",
+   "National Penal s.161"
+  ]
+ },
+ {
+  "id": 13,
+  "kind": "story",
+  "q": "A man was found with cannabis in his pocket.",
+  "gold": [
+   [
+    "Narcotic",
+    "14"
+   ]
+  ],
+  "rewrite": "A man was found with cannabis in his pocket.",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Narcotic Drugs s.12",
+   "Narcotic Drugs s.4",
+   "Narcotic Drugs s.14",
+   "Narcotic Drugs s.19",
+   "Narcotic Drugs s.3"
+  ]
+ },
+ {
+  "id": 14,
+  "kind": "story",
+  "q": "A landlord lets people sell drugs in his building.",
+  "gold": [
+   [
+    "Narcotic",
+    "15"
+   ]
+  ],
+  "rewrite": "landlord permits drug sale in building negligence offence punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Narcotic Drugs s.15",
+   "National Penal s.234",
+   "National Penal s.237",
+   "Narcotic Drugs s.8",
+   "Narcotic Drugs s.12"
+  ]
+ },
+ {
+  "id": 15,
+  "kind": "story",
+  "q": "A man was caught again selling drugs after already being punished once.",
+  "gold": [
+   [
+    "Narcotic",
+    "16"
+   ]
+  ],
+  "rewrite": "man caught again selling drugs already punished once drug offence punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Narcotic Drugs s.16",
+   "National Penal s.9",
+   "Narcotic Drugs s.14",
+   "Narcotic Drugs s.14",
+   "Narcotic Drugs s.14"
+  ]
+ },
+ {
+  "id": 16,
+  "kind": "story",
+  "q": "My husband wants a divorce without my consent. When can he do that?",
+  "gold": [
+   [
+    "Civil",
+    "94"
+   ]
+  ],
+  "rewrite": "husband divorce without wife's consent grounds offence punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.219",
+   "National Civil s.95",
+   "National Civil s.94",
+   "National Penal s.171",
+   "National Civil s.93"
+  ]
+ },
+ {
+  "id": 17,
+  "kind": "story",
+  "q": "My wife left me and I want to end the marriage. Can she also divorce me?",
+  "gold": [
+   [
+    "Civil",
+    "95"
+   ],
+   [
+    "Civil",
+    "93"
+   ]
+  ],
+  "rewrite": "abandonment divorce spouse termination marriage rights",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Civil s.95",
+   "National Civil s.93",
+   "National Civil s.94",
+   "National Civil s.96",
+   "National Civil s.82"
+  ]
+ },
+ {
+  "id": 18,
+  "kind": "story",
+  "q": "Do daughters get an equal share of the family property?",
+  "gold": [
+   [
+    "Civil",
+    "206"
+   ]
+  ],
+  "rewrite": "inheritance equal share daughters family property",
+  "faiss5": false,
+  "faiss10": false,
+  "rerank5": false,
+  "retrieved": [
+   "National Civil s.210",
+   "National Civil s.209",
+   "National Civil s.208",
+   "National Civil s.103",
+   "National Civil s.257"
+  ]
+ },
+ {
+  "id": 19,
+  "kind": "story",
+  "q": "A couple wants to adopt a child. What is needed?",
+  "gold": [
+   [
+    "Civil",
+    "172"
+   ],
+   [
+    "Civil",
+    "175"
+   ],
+   [
+    "Civil",
+    "177"
+   ]
+  ],
+  "rewrite": "adoption requirements married couple Nepali law",
+  "faiss5": false,
+  "faiss10": false,
+  "rerank5": false,
+  "retrieved": [
+   "National Civil s.194",
+   "National Civil s.194",
+   "National Civil s.194",
+   "National Civil s.197",
+   "National Civil s.189"
+  ]
+ },
+ {
+  "id": 20,
+  "kind": "story",
+  "q": "The police arrested my brother yesterday. How long can they keep him?",
+  "gold": [
+   [
+    "Procedure",
+    "14"
+   ]
+  ],
+  "rewrite": "police arrested brother yesterday offence detention period",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Crimi s.14",
+   "National Crimi s.14",
+   "National Crimi s.78",
+   "National Crimi s.77",
+   "National Crimi s.67"
+  ]
+ },
+ {
+  "id": 21,
+  "kind": "story",
+  "q": "The police refused to register my complaint about a crime.",
+  "gold": [
+   [
+    "Procedure",
+    "5"
+   ],
+   [
+    "Procedure",
+    "4"
+   ]
+  ],
+  "rewrite": "offence of refusing to register complaint by police punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Crimi s.5",
+   "National Crimi s.5",
+   "National Crimi s.50",
+   "National Crimi s.53",
+   "National Civil s.305"
+  ]
+ },
+ {
+  "id": 22,
+  "kind": "story",
+  "q": "My cousin is accused of a crime. Can he get out of jail by paying a bond?",
+  "gold": [
+   [
+    "Procedure",
+    "68"
+   ]
+  ],
+  "rewrite": "cousin accused offence bond release jail",
+  "faiss5": false,
+  "faiss10": false,
+  "rerank5": false,
+  "retrieved": [
+   "National Crimi s.74",
+   "National Crimi s.77",
+   "National Crimi s.72",
+   "National Crimi s.76",
+   "National Crimi s.75"
+  ]
+ },
+ {
+  "id": 23,
+  "kind": "story",
+  "q": "The court convicted me and I disagree with the judgment.",
+  "gold": [
+   [
+    "Procedure",
+    "134"
+   ],
+   [
+    "Procedure",
+    "136"
+   ]
+  ],
+  "rewrite": "conviction appeal grounds punishment offence",
+  "faiss5": false,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Crimi s.134",
+   "National Crimi s.135",
+   "National Crimi s.144",
+   "National Crimi s.150",
+   "National Crimi s.153"
+  ]
+ },
+ {
+  "id": 24,
+  "kind": "story",
+  "q": "A 12 year old boy committed a theft. Can he be punished?",
+  "gold": [
+   [
+    "Penal",
+    "45"
+   ],
+   [
+    "Children",
+    "36"
+   ]
+  ],
+  "rewrite": "12 year old boy theft punishment offence",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Act Relating t s.36",
+   "National Penal s.45",
+   "National Penal s.241",
+   "National Penal s.242",
+   "Criminal Offen s.16"
+  ]
+ },
+ {
+  "id": 25,
+  "kind": "direct",
+  "q": "What are the rights of a child under Nepali law?",
+  "gold": [
+   [
+    "Children",
+    "3"
+   ],
+   [
+    "Children",
+    "7"
+   ],
+   [
+    "Children",
+    "15"
+   ],
+   [
+    "Constitution",
+    "39"
+   ]
+  ],
+  "rewrite": "child rights Nepali law child protection negligence offence compensation punishment hurt grievous hurt",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Constitution o s.39",
+   "Constitution o s.39",
+   "Act Relating t s.3",
+   "Act Relating t s.7",
+   "Act Relating t s.48"
+  ]
+ },
+ {
+  "id": 26,
+  "kind": "direct",
+  "q": "Does the constitution protect against torture in custody?",
+  "gold": [
+   [
+    "Constitution",
+    "22"
+   ]
+  ],
+  "rewrite": "constitutional protection against torture in custody",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Constitution o s.22",
+   "Constitution o s.158",
+   "National Penal s.167",
+   "National Penal s.167",
+   "National Penal s.167"
+  ]
+ },
+ {
+  "id": 27,
+  "kind": "direct",
+  "q": "What does the constitution say about the right to privacy?",
+  "gold": [
+   [
+    "Constitution",
+    "28"
+   ]
+  ],
+  "rewrite": "constitutional right to privacy offence punishment compensation",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Constitution o s.28",
+   "National Civil s.21",
+   "National Penal s.25",
+   "National Penal s.298",
+   "National Penal s.294"
+  ]
+ },
+ {
+  "id": 28,
+  "kind": "direct",
+  "q": "What is the constitutional right to education?",
+  "gold": [
+   [
+    "Constitution",
+    "31"
+   ],
+   [
+    "Children",
+    "15"
+   ]
+  ],
+  "rewrite": "constitutional right to education",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Constitution o s.31",
+   "Constitution o s.39",
+   "Constitution o s.42",
+   "Act Relating t s.15",
+   "Constitution o s.47"
+  ]
+ },
+ {
+  "id": 29,
+  "kind": "direct",
+  "q": "Can the court order community service instead of prison?",
+  "gold": [
+   [
+    "Sentencing",
+    "22"
+   ]
+  ],
+  "rewrite": "court order community service instead of prison punishment offence",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Criminal Offen s.22",
+   "Criminal Offen s.22",
+   "Criminal Offen s.22",
+   "Criminal Offen s.22",
+   "Criminal Offen s.17"
+  ]
+ },
+ {
+  "id": 30,
+  "kind": "direct",
+  "q": "When can a prison sentence be suspended?",
+  "gold": [
+   [
+    "Sentencing",
+    "24"
+   ]
+  ],
+  "rewrite": "conditions for suspension of prison sentence punishment offence",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Criminal Offen s.24",
+   "Criminal Offen s.24",
+   "Criminal Offen s.24",
+   "Criminal Offen s.24",
+   "Criminal Offen s.24"
+  ]
+ },
+ {
+  "id": 31,
+  "kind": "direct",
+  "q": "Can narcotics officers search a place without a warrant?",
+  "gold": [
+   [
+    "Narcotic",
+    "8"
+   ]
+  ],
+  "rewrite": "narcotics officers search without warrant offence punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Narcotic Drugs s.8",
+   "Narcotic Drugs s.8",
+   "Narcotic Drugs s.7",
+   "Narcotic Drugs s.21B",
+   "National Crimi s.57"
+  ]
+ },
+ {
+  "id": 32,
+  "kind": "direct",
+  "q": "Who has to prove guilt in a narcotics case?",
+  "gold": [
+   [
+    "Narcotic",
+    "12"
+   ]
+  ],
+  "rewrite": "burden of proof narcotics offence who must prove guilt",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "Narcotic Drugs s.12",
+   "National Crimi s.123",
+   "National Crimi s.123",
+   "Narcotic Drugs s.18B",
+   "Narcotic Drugs s.19"
+  ]
+ },
+ {
+  "id": 33,
+  "kind": "direct",
+  "q": "What is the legal ground for abortion in Nepal?",
+  "gold": [
+   [
+    "Penal",
+    "189"
+   ],
+   [
+    "Penal",
+    "188"
+   ]
+  ],
+  "rewrite": "grounds for abortion",
+  "faiss5": false,
+  "faiss10": false,
+  "rerank5": false,
+  "retrieved": [
+   "Constitution o s.38",
+   "Constitution o s.253",
+   "Constitution o s.51",
+   "Constitution o s.18",
+   "Constitution o s.39"
+  ]
+ },
+ {
+  "id": 34,
+  "kind": "direct",
+  "q": "What is the punishment for forging a document?",
+  "gold": [
+   [
+    "Penal",
+    "276"
+   ]
+  ],
+  "rewrite": "document forgery punishment",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.276",
+   "National Penal s.277",
+   "National Penal s.278",
+   "National Penal s.276",
+   "National Penal s.276"
+  ]
+ },
+ {
+  "id": 35,
+  "kind": "direct",
+  "q": "Is it an offence to cause hurt in a heat of passion after grave provocation?",
+  "gold": [
+   [
+    "Penal",
+    "194"
+   ]
+  ],
+  "rewrite": "offence of hurt in heat of passion after grave provocation",
+  "faiss5": true,
+  "faiss10": true,
+  "rerank5": true,
+  "retrieved": [
+   "National Penal s.194",
+   "National Penal s.194",
+   "National Penal s.194",
+   "National Penal s.192",
+   "National Penal s.22"
+  ]
+ }
+]
