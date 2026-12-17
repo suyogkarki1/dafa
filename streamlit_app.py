@@ -1,4 +1,4 @@
-"""Streamlit chat UI for Kanun Sathi: conversational memory + inspectable source chunks"""
+"""Streamlit chat UI for Dafa: conversational memory + inspectable source chunks"""
 
 import sys
 import time
@@ -13,7 +13,7 @@ from src.document_ingestion.document_processor import DocumentProcessor
 from src.graph_builder.graph_builder import GraphBuilder
 from src.vectorstore.vectorstore import VectorStore
 
-st.set_page_config(page_title="Kanun Sathi", page_icon="⚖️", layout="wide")
+st.set_page_config(page_title="Dafa", page_icon="⚖️", layout="wide")
 
 st.markdown("""
 <style>
@@ -74,7 +74,7 @@ def main():
     graph, n_chunks = load_system()
 
     with st.sidebar:
-        st.title("⚖️ Kanun Sathi")
+        st.title("⚖️ Dafa")
         st.caption(f"{n_chunks} chunks indexed · top {Config.TOP_K} sent to the LLM")
         st.markdown(f"Memory: last **{Config.MEMORY_TURNS}** turns")
         if st.button("🗑️ New conversation", use_container_width=True):

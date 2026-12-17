@@ -1,4 +1,4 @@
-# Kanun Sathi ⚖️
+# Dafa ⚖️
 
 A conversational RAG assistant for Nepali law. Describe a situation or ask about a statute, and it finds the relevant sections, answers in plain language, and shows the exact text it used.
 
